@@ -1,0 +1,15 @@
+project:
+  type: website
+  
+brand: _brand.yml
+
+website:
+  title: "sample_quarto_portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+
+
